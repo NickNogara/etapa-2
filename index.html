@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Stile.css">
+    <title>Nog Transportes</title>
+</head>
+<body>
+   <header>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#bcontato">Contato</a>
+    </nav>
+    <h1>Nog Transportes </h1>  
+</header>
+ 
+<main>
+<section class="Hero Section">
+   
+    <h2 id="inicio">Bem-vindo à Nog Transportes</h2>
+    <p>A NOG Transportes de Passageiros é a escolha ideal<br> 
+    para quem busca viajar com segurança, conforto e tranquilidade.<br>
+    Com compromisso, pontualidade e atendimento de qualidade,<br>
+    oferecemos soluções de transporte que conectam pessoas aos seus destinos,<br> tornando cada viagem uma experiência confiável e agradável.</p>
+    <img src="img/Logo.webp" alt="Ônibus da Nog Transportes em uma rodovia ao pôr do sol" width="1774" height="887">
+
+</section> 
+   
+
+<section class="beneficios/sobre">
+    <h2 id="sobre">Benefícios/sobre</h2> 
+    <p>Sobre a NOG Transportes de Passageiros
+    A NOG Transportes de Passageiros tem como objetivo,<br>
+    oferecer soluções de transporte com qualidade, segurança e responsabilidade.<br>
+    Nosso trabalho é conectar pessoas aos seus destinos, proporcionando tranquilidade,<br>
+    conforto e confiança em cada viagem.</p>
+    <ul>
+        <li>Segurança: compromisso com a proteção dos passageiros em todos os trajetos.</li>
+        <li>Conforto: viagens planejadas para proporcionar bem-estar.</li>
+        <li>Frota moderna e bem mantida</li>
+        <li>Atendimento ao cliente de qualidade</li>
+        <li>Serviços personalizados para atender às necessidades dos clientes</li>
+    </ul>
+</section>
+
+<section id="clientes" class="clientes" aria-labelledby="titulo-clientes">
+    <h2 id="titulo-clientes">Quem já confia em nós</h2>
+    <p>Clientes demonstrativos da API pública JSONPlaceholder.</p>
+    <p id="status-clientes" role="status">Buscando clientes...</p>
+    <ul id="lista-clientes"></ul>
+</section>
+
+<section class="contato/cadastro">
+   
+<h2 id="bcontato">Contato:</h2>
+    <form id="form-contato">
+
+  <label>
+    Seu e-mail:
+    <input type="email" name="email" required autocomplete="email">
+  </label>
+  <label>
+    Sua mensagem:
+    <textarea name="mensagem" required></textarea>
+  </label>
+  <button type="submit" id="botao-enviar">Enviar</button>
+  <p id="status-formulario" role="status"></p>
+</form>
+</section>
+
+</main>
+<footer>
+    <p>© 2026 Nog Transportes. Todos os direitos reservados.</p>
+
+
+<section class ="sobre">
+    <h2>Sobre a empresa</h2>
+    <p>A Nog Transportes oferece transporte de passageiros com segurança, conforto e responsabilidade.</p>
+
+</section>
+
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

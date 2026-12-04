@@ -1,0 +1,247 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #061b38;
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #159be8;
+}
+
+
+img {
+    max-width: 40%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.Hero.Section {
+    background: linear-gradient(135deg, #061b38, #104c85);
+    color: white;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+
+.Hero.Section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.Hero.Section p {
+    font-size: 18px;
+    line-height: 2;
+}
+
+[class="beneficios/sobre"] {
+    background-color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+[class="beneficios/sobre"] h2 {
+    color: #061b38;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+[class="beneficios/sobre"] p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+[class="beneficios/sobre"] ul {
+    list-style: none;
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+[class="beneficios/sobre"] li {
+    background-color: #edf5fc;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #159be8;
+    transition: 0.3s;
+}
+
+[class="beneficios/sobre"] li:hover {
+    transform: translateY(-5px);
+    background-color: #dceeff;
+}
+
+[class="contato/cadastro"] {
+    background-color: #eaf1f8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+[class="contato/cadastro"] h2 {
+    color: #061b38;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+form label {
+    color: #061b38;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border: 1px solid #b8c9d9;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 3px solid #09649c;
+    border-color: #159be8;
+}
+
+button {
+    background-color: #09649c;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #061b38;
+}
+
+footer {
+    background-color: #061b38;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+footer .sobre {
+    padding: 30px 20px;
+    color: white;
+    text-align: center;
+}
+
+footer .sobre h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .Hero.Section h2 {
+        font-size: 27px;
+    }
+
+    .Hero.Section p {
+        font-size: 15px;
+    }
+
+    [class="beneficios/sobre"] ul {
+        grid-template-columns: 1fr;
+    }
+
+    [class="beneficios/sobre"] h2,
+    [class="contato/cadastro"] h2 {
+        font-size: 26px;
+    }
+}
+
+.clientes { padding: 70px 20px; text-align: center; background: white; }
+.clientes h2 { color: #061b38; font-size: 32px; margin-bottom: 20px; }
+#lista-clientes { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; max-width: 850px; margin: 20px auto 0; }
+#lista-clientes li { background: #edf5fc; padding: 22px; border-radius: 10px; border-left: 5px solid #159be8; }
+button:disabled { background: #46576a; cursor: wait; }
+:focus-visible { outline: 3px solid #09649c; outline-offset: 3px; }
+nav a:focus-visible { outline-color: white; }
+
+.Hero.Section img {
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 30px auto 0;
+    border-radius: 10px;
+}
